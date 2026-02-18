@@ -1,0 +1,11 @@
+[project]
+name = "expense-cli"
+version = "1.0.0"
+description = "CLI Expense Tracker"
+authors = [{name="Vacha"}]
+
+[project.scripts]
+expense = "app.main:main"
+
+[tool.setuptools]
+packages = ["app"]
